@@ -1,0 +1,13 @@
+{
+  "name": "agente-alberto",
+  "version": "0.1.0",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/index.js",
+    "check": "node --check src/index.js && node --check src/github.js && node --check src/executor.js && node --check src/playbooks.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

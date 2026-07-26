@@ -1,0 +1,15 @@
+{
+  "github": {
+    "owner": "albertox35",
+    "repo": "agente-alberto",
+    "branch": "main",
+    "token": "PEGA_AQUI_UN_TOKEN_FINE_GRAINED"
+  },
+  "poll_interval_seconds": 60,
+  "command_timeout_seconds": 120,
+  "max_output_chars": 30000,
+  "projects": {
+    "n8n_base": "E:\\Users\\user\\Documents\\n8n_viajes",
+    "evolution_api": "E:\\Users\\user\\Documents\\n8n_viajes\\Evolution_API"
+  }
+}

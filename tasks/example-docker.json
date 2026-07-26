@@ -1,0 +1,6 @@
+{
+  "id": "example-docker",
+  "title": "Diagnóstico de Docker",
+  "playbook": "docker-diagnostic",
+  "created_at": "2026-07-25T00:00:00Z"
+}
